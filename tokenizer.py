@@ -1,6 +1,6 @@
 import tiktoken
 
-text="Hello, how are you doing today?"
+text="Hello,_how_are_you_doing_today?"
 tokenizer = tiktoken.encoding_for_model("gpt-4o")
 tokens=tokenizer.encode(text)
 
