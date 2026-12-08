@@ -164,3 +164,4 @@ python tokenizer.py
 - [ ] Compare repeated and unique variants of a single short word.
 - [ ] Document an observed tokenizer behavior for a single short word.
 - [ ] Build a reproducible fixture using a single short word.
+- [ ] Count tokens in an example with a two-word phrase.
