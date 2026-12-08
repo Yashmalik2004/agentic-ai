@@ -151,3 +151,4 @@ python tokenizer.py
 - [ ] Test response handling with an empty or missing text field.
 - [ ] Avoid logging sample prompts that may contain private information.
 - [ ] Keep live API requests out of automated tests by default.
+- [ ] Add a repeatable sample input for comparing tokenizer changes.
