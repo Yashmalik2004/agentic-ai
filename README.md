@@ -197,3 +197,4 @@ python tokenizer.py
 - [ ] Count tokens in an example with repeated internal spaces.
 - [ ] Inspect token IDs for repeated internal spaces.
 - [ ] Decode the token sequence for repeated internal spaces.
+- [ ] Compare two lengths of repeated internal spaces.
