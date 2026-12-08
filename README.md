@@ -64,3 +64,4 @@ python tokenizer.py
 - [ ] Try tokenizing a string that contains a tab character.
 - [ ] Try tokenizing a string that contains non-English text.
 - [ ] Compare token counts for a word and its plural form.
+- [ ] Compare token counts for a word and a related word with a prefix.
