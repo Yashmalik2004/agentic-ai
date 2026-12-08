@@ -62,3 +62,4 @@ python tokenizer.py
 - [ ] Compare token counts for plain text and punctuation-heavy text.
 - [ ] Try tokenizing a string that contains a newline.
 - [ ] Try tokenizing a string that contains a tab character.
+- [ ] Try tokenizing a string that contains non-English text.
