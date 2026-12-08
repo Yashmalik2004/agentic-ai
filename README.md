@@ -123,3 +123,4 @@ python tokenizer.py
 - [ ] Use consistent spacing around assignment operators in the examples.
 - [ ] Choose descriptive names for example variables.
 - [ ] Keep example prompts short enough to inspect easily.
+- [ ] Separate configuration from the prompt text.
