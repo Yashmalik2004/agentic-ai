@@ -130,3 +130,4 @@ python tokenizer.py
 - [ ] Verify the tokenizer output is repeatable for unchanged input.
 - [ ] Review the README commands in a new PowerShell session.
 - [ ] Check the Git status before recording generated experiment output.
+- [ ] Review the final checklist and remove any item that no longer applies.
