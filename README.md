@@ -274,3 +274,4 @@ python tokenizer.py
 - [ ] Compare repeated and unique variants of email-shaped sample text.
 - [ ] Document an observed tokenizer behavior for email-shaped sample text.
 - [ ] Build a reproducible fixture using email-shaped sample text.
+- [ ] Count tokens in an example with a snake_case identifier.
