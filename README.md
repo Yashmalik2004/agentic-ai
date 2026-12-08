@@ -48,3 +48,4 @@ python tokenizer.py
 - [ ] Print only the response text instead of the full response object.
 - [ ] Inspect the response metadata returned by the API.
 - [ ] Measure the elapsed time for one API request.
+- [ ] Handle a missing API key with a clear error message.
