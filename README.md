@@ -54,3 +54,4 @@ python tokenizer.py
 - [ ] Compare concise and detailed prompts for the same question.
 - [ ] Ask the model for a response in a fixed number of sentences.
 - [ ] Ask the model to return a short numbered list.
+- [ ] Compare two phrasings of the same question.
