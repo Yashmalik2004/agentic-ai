@@ -328,3 +328,4 @@ python tokenizer.py
 - [ ] Inspect token IDs for newline-separated text.
 - [ ] Decode the token sequence for newline-separated text.
 - [ ] Compare two lengths of newline-separated text.
+- [ ] Check encode-decode round-tripping for newline-separated text.
