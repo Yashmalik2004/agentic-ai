@@ -56,3 +56,4 @@ python tokenizer.py
 - [ ] Ask the model to return a short numbered list.
 - [ ] Compare two phrasings of the same question.
 - [ ] Save a sample response to a local file excluded from Git.
+- [ ] Try a prompt that asks for a definition and an example.
