@@ -333,3 +333,4 @@ python tokenizer.py
 - [ ] Try normalized and unnormalized forms of newline-separated text.
 - [ ] Compare repeated and unique variants of newline-separated text.
 - [ ] Document an observed tokenizer behavior for newline-separated text.
+- [ ] Build a reproducible fixture using newline-separated text.
