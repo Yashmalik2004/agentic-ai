@@ -41,3 +41,4 @@ python tokenizer.py
 - [ ] Document how to activate the virtual environment in PowerShell.
 - [ ] Document how to deactivate the virtual environment.
 - [ ] Add a note explaining why the API key must remain private.
+- [ ] Try loading the API key from the process environment without a .env file.
