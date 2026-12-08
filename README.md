@@ -305,3 +305,4 @@ python tokenizer.py
 - [ ] Document an observed tokenizer behavior for a short Python expression.
 - [ ] Build a reproducible fixture using a short Python expression.
 - [ ] Count tokens in an example with a small JSON object.
+- [ ] Inspect token IDs for a small JSON object.
