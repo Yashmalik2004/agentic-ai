@@ -257,3 +257,4 @@ python tokenizer.py
 - [ ] Count tokens in an example with a URL path.
 - [ ] Inspect token IDs for a URL path.
 - [ ] Decode the token sequence for a URL path.
+- [ ] Compare two lengths of a URL path.
