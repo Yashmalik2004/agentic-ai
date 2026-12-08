@@ -191,3 +191,4 @@ python tokenizer.py
 - [ ] Check encode-decode round-tripping for trailing whitespace.
 - [ ] Record token boundaries found in trailing whitespace.
 - [ ] Try normalized and unnormalized forms of trailing whitespace.
+- [ ] Compare repeated and unique variants of trailing whitespace.
