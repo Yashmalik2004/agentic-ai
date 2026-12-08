@@ -165,3 +165,4 @@ python tokenizer.py
 - [ ] Document an observed tokenizer behavior for a single short word.
 - [ ] Build a reproducible fixture using a single short word.
 - [ ] Count tokens in an example with a two-word phrase.
+- [ ] Inspect token IDs for a two-word phrase.
