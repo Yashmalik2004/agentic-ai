@@ -322,3 +322,4 @@ python tokenizer.py
 - [ ] Record token boundaries found in a Markdown heading.
 - [ ] Try normalized and unnormalized forms of a Markdown heading.
 - [ ] Compare repeated and unique variants of a Markdown heading.
+- [ ] Document an observed tokenizer behavior for a Markdown heading.
