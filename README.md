@@ -87,3 +87,4 @@ python tokenizer.py
 - [ ] Add a module docstring describing the tokenizer example.
 - [ ] Use main functions so the examples can be imported safely.
 - [ ] Add the standard main-module guard to an example script.
+- [ ] Add a test for token counting an empty string.
