@@ -1,0 +1,33 @@
+# Agentic AI Practice
+
+Small Python experiments with the OpenAI API and tokenization.
+
+## Scripts
+
+- `agents.py` sends a question to the OpenAI Responses API using the `gpt-4o` model.
+- `tokenizer.py` encodes a sample string with the `tiktoken` encoding for `gpt-4o` and prints its token IDs and count.
+
+## Setup
+
+Use Python 3.10 or later. From the project directory, install the packages used by the scripts:
+
+```powershell
+python -m pip install openai python-dotenv tiktoken
+```
+
+Set your OpenAI API key in the environment. In PowerShell, for the current terminal session:
+
+```powershell
+$env:OPENAI_API_KEY = "your-api-key"
+```
+
+Alternatively, create a local `.env` file containing `OPENAI_API_KEY=your-api-key`. The `.env` file is excluded from Git; do not commit API keys.
+
+## Run
+
+```powershell
+python agents.py
+python tokenizer.py
+```
+
+`agents.py` makes an API request and requires a valid API key and network access. `tokenizer.py` runs locally after installing its dependency.
