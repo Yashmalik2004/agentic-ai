@@ -223,3 +223,4 @@ python tokenizer.py
 - [ ] Try normalized and unnormalized forms of a question ending in a question mark.
 - [ ] Compare repeated and unique variants of a question ending in a question mark.
 - [ ] Document an observed tokenizer behavior for a question ending in a question mark.
+- [ ] Build a reproducible fixture using a question ending in a question mark.
