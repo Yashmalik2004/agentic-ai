@@ -138,3 +138,4 @@ python tokenizer.py
 - [ ] Compare estimated prompt tokens with the API usage metadata.
 - [ ] Review the current pricing documentation before estimating request cost.
 - [ ] Try a short sample input that contains accented characters.
+- [ ] Try a short sample input that contains emoji characters.
