@@ -122,3 +122,4 @@ python tokenizer.py
 - [ ] Check for trailing whitespace in example strings.
 - [ ] Use consistent spacing around assignment operators in the examples.
 - [ ] Choose descriptive names for example variables.
+- [ ] Keep example prompts short enough to inspect easily.
