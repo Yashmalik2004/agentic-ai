@@ -215,3 +215,4 @@ python tokenizer.py
 - [ ] Document an observed tokenizer behavior for a punctuation sequence.
 - [ ] Build a reproducible fixture using a punctuation sequence.
 - [ ] Count tokens in an example with a question ending in a question mark.
+- [ ] Inspect token IDs for a question ending in a question mark.
