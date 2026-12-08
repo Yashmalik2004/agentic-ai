@@ -136,3 +136,4 @@ python tokenizer.py
 - [ ] Keep the practice examples small enough to run and review independently.
 - [ ] Compare the first and last token IDs for several sample strings.
 - [ ] Compare estimated prompt tokens with the API usage metadata.
+- [ ] Review the current pricing documentation before estimating request cost.
