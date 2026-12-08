@@ -196,3 +196,4 @@ python tokenizer.py
 - [ ] Build a reproducible fixture using trailing whitespace.
 - [ ] Count tokens in an example with repeated internal spaces.
 - [ ] Inspect token IDs for repeated internal spaces.
+- [ ] Decode the token sequence for repeated internal spaces.
