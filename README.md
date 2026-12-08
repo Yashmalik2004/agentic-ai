@@ -239,3 +239,4 @@ python tokenizer.py
 - [ ] Decode the token sequence for a comma-separated integer.
 - [ ] Compare two lengths of a comma-separated integer.
 - [ ] Check encode-decode round-tripping for a comma-separated integer.
+- [ ] Record token boundaries found in a comma-separated integer.
