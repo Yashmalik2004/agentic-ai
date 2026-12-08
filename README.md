@@ -152,3 +152,4 @@ python tokenizer.py
 - [ ] Avoid logging sample prompts that may contain private information.
 - [ ] Keep live API requests out of automated tests by default.
 - [ ] Add a repeatable sample input for comparing tokenizer changes.
+- [ ] Check how punctuation changes token boundaries in a fixed sentence.
