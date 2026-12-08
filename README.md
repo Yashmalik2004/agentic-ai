@@ -157,3 +157,4 @@ python tokenizer.py
 - [ ] Compare tokenization before and after trimming outer whitespace.
 - [ ] Inspect token IDs for a single short word.
 - [ ] Decode the token sequence for a single short word.
+- [ ] Compare two lengths of a single short word.
