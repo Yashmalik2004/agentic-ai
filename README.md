@@ -233,3 +233,4 @@ python tokenizer.py
 - [ ] Try normalized and unnormalized forms of a decimal number.
 - [ ] Compare repeated and unique variants of a decimal number.
 - [ ] Document an observed tokenizer behavior for a decimal number.
+- [ ] Build a reproducible fixture using a decimal number.
