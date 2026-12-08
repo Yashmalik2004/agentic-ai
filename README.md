@@ -234,3 +234,4 @@ python tokenizer.py
 - [ ] Compare repeated and unique variants of a decimal number.
 - [ ] Document an observed tokenizer behavior for a decimal number.
 - [ ] Build a reproducible fixture using a decimal number.
+- [ ] Count tokens in an example with a comma-separated integer.
