@@ -91,3 +91,4 @@ python tokenizer.py
 - [ ] Add a test for token counting ordinary text.
 - [ ] Add a test for token counting punctuation-heavy text.
 - [ ] Mock the API client in a unit test instead of making a live request.
+- [ ] Test the response formatting helper with a sample response.
