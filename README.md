@@ -335,3 +335,4 @@ python tokenizer.py
 - [ ] Document an observed tokenizer behavior for newline-separated text.
 - [ ] Build a reproducible fixture using newline-separated text.
 - [ ] Count tokens in an example with accented text.
+- [ ] Inspect token IDs for accented text.
