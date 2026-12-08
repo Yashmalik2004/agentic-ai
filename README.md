@@ -225,3 +225,4 @@ python tokenizer.py
 - [ ] Document an observed tokenizer behavior for a question ending in a question mark.
 - [ ] Build a reproducible fixture using a question ending in a question mark.
 - [ ] Count tokens in an example with a decimal number.
+- [ ] Inspect token IDs for a decimal number.
