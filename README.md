@@ -111,3 +111,4 @@ python tokenizer.py
 - [ ] Validate structured output before using its fields.
 - [ ] Try a multi-turn conversation using the documented API pattern.
 - [ ] Keep conversation history separate from the API key configuration.
+- [ ] Add a simple limit to the length of sample input text.
