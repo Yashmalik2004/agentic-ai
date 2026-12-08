@@ -51,3 +51,4 @@ python tokenizer.py
 - [ ] Handle a missing API key with a clear error message.
 - [ ] Handle a network failure without printing sensitive data.
 - [ ] Add a request timeout and document its value.
+- [ ] Compare concise and detailed prompts for the same question.
