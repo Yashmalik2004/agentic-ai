@@ -316,3 +316,4 @@ python tokenizer.py
 - [ ] Build a reproducible fixture using a small JSON object.
 - [ ] Count tokens in an example with a Markdown heading.
 - [ ] Inspect token IDs for a Markdown heading.
+- [ ] Decode the token sequence for a Markdown heading.
