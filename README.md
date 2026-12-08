@@ -75,3 +75,4 @@ python tokenizer.py
 - [ ] Try encoding an empty string.
 - [ ] Try encoding a string containing only whitespace.
 - [ ] Compare the model-specific encoding with an explicit encoding name.
+- [ ] Check what happens when an unsupported model name is supplied.
