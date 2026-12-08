@@ -149,3 +149,4 @@ python tokenizer.py
 - [ ] Keep API request prompts separate from response formatting.
 - [ ] Validate required fields when experimenting with structured output.
 - [ ] Test response handling with an empty or missing text field.
+- [ ] Avoid logging sample prompts that may contain private information.
