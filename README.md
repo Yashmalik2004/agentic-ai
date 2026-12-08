@@ -266,3 +266,4 @@ python tokenizer.py
 - [ ] Build a reproducible fixture using a URL path.
 - [ ] Count tokens in an example with email-shaped sample text.
 - [ ] Inspect token IDs for email-shaped sample text.
+- [ ] Decode the token sequence for email-shaped sample text.
