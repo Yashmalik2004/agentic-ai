@@ -73,3 +73,4 @@ python tokenizer.py
 - [ ] Print decoded token pieces with their token IDs side by side.
 - [ ] Join decoded token pieces and compare them with the original input.
 - [ ] Try encoding an empty string.
+- [ ] Try encoding a string containing only whitespace.
