@@ -108,3 +108,4 @@ python tokenizer.py
 - [ ] Record the date when an API behavior is verified.
 - [ ] Add a note that API responses can change over time.
 - [ ] Try requesting structured output for a small example.
+- [ ] Validate structured output before using its fields.
