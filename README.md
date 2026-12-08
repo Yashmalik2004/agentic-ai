@@ -351,3 +351,4 @@ python tokenizer.py
 - [ ] Check encode-decode round-tripping for text containing an emoji.
 - [ ] Record token boundaries found in text containing an emoji.
 - [ ] Try normalized and unnormalized forms of text containing an emoji.
+- [ ] Compare repeated and unique variants of text containing an emoji.
