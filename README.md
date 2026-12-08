@@ -285,3 +285,4 @@ python tokenizer.py
 - [ ] Document an observed tokenizer behavior for a snake_case identifier.
 - [ ] Build a reproducible fixture using a snake_case identifier.
 - [ ] Count tokens in an example with a camelCase identifier.
+- [ ] Inspect token IDs for a camelCase identifier.
