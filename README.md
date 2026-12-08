@@ -251,3 +251,4 @@ python tokenizer.py
 - [ ] Check encode-decode round-tripping for an ISO-formatted date.
 - [ ] Record token boundaries found in an ISO-formatted date.
 - [ ] Try normalized and unnormalized forms of an ISO-formatted date.
+- [ ] Compare repeated and unique variants of an ISO-formatted date.
