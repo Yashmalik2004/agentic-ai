@@ -235,3 +235,4 @@ python tokenizer.py
 - [ ] Document an observed tokenizer behavior for a decimal number.
 - [ ] Build a reproducible fixture using a decimal number.
 - [ ] Count tokens in an example with a comma-separated integer.
+- [ ] Inspect token IDs for a comma-separated integer.
