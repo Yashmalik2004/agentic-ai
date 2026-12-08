@@ -120,3 +120,4 @@ python tokenizer.py
 - [ ] Add a note explaining that token IDs are not word IDs.
 - [ ] Add a note explaining that one word may use multiple tokens.
 - [ ] Check for trailing whitespace in example strings.
+- [ ] Use consistent spacing around assignment operators in the examples.
