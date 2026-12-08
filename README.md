@@ -192,3 +192,4 @@ python tokenizer.py
 - [ ] Record token boundaries found in trailing whitespace.
 - [ ] Try normalized and unnormalized forms of trailing whitespace.
 - [ ] Compare repeated and unique variants of trailing whitespace.
+- [ ] Document an observed tokenizer behavior for trailing whitespace.
