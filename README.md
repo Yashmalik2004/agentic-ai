@@ -205,3 +205,4 @@ python tokenizer.py
 - [ ] Document an observed tokenizer behavior for repeated internal spaces.
 - [ ] Build a reproducible fixture using repeated internal spaces.
 - [ ] Count tokens in an example with a punctuation sequence.
+- [ ] Inspect token IDs for a punctuation sequence.
