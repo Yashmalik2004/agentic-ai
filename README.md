@@ -349,3 +349,4 @@ python tokenizer.py
 - [ ] Decode the token sequence for text containing an emoji.
 - [ ] Compare two lengths of text containing an emoji.
 - [ ] Check encode-decode round-tripping for text containing an emoji.
+- [ ] Record token boundaries found in text containing an emoji.
