@@ -166,3 +166,4 @@ python tokenizer.py
 - [ ] Build a reproducible fixture using a single short word.
 - [ ] Count tokens in an example with a two-word phrase.
 - [ ] Inspect token IDs for a two-word phrase.
+- [ ] Decode the token sequence for a two-word phrase.
