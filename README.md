@@ -146,3 +146,4 @@ python tokenizer.py
 - [ ] Check the API documentation before changing retry behavior.
 - [ ] Add a maximum output length to a response experiment.
 - [ ] Compare a complete response with a streaming response.
+- [ ] Keep API request prompts separate from response formatting.
