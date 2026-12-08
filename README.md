@@ -300,3 +300,4 @@ python tokenizer.py
 - [ ] Compare two lengths of a short Python expression.
 - [ ] Check encode-decode round-tripping for a short Python expression.
 - [ ] Record token boundaries found in a short Python expression.
+- [ ] Try normalized and unnormalized forms of a short Python expression.
