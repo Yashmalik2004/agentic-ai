@@ -283,3 +283,4 @@ python tokenizer.py
 - [ ] Try normalized and unnormalized forms of a snake_case identifier.
 - [ ] Compare repeated and unique variants of a snake_case identifier.
 - [ ] Document an observed tokenizer behavior for a snake_case identifier.
+- [ ] Build a reproducible fixture using a snake_case identifier.
