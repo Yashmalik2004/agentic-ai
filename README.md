@@ -115,3 +115,4 @@ python tokenizer.py
 - [ ] Check how token counts grow as sample input length increases.
 - [ ] Compare a repeated phrase with a phrase containing varied words.
 - [ ] Try tokenizing a short code snippet.
+- [ ] Try tokenizing a small JSON string.
