@@ -237,3 +237,4 @@ python tokenizer.py
 - [ ] Count tokens in an example with a comma-separated integer.
 - [ ] Inspect token IDs for a comma-separated integer.
 - [ ] Decode the token sequence for a comma-separated integer.
+- [ ] Compare two lengths of a comma-separated integer.
