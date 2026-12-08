@@ -291,3 +291,4 @@ python tokenizer.py
 - [ ] Check encode-decode round-tripping for a camelCase identifier.
 - [ ] Record token boundaries found in a camelCase identifier.
 - [ ] Try normalized and unnormalized forms of a camelCase identifier.
+- [ ] Compare repeated and unique variants of a camelCase identifier.
