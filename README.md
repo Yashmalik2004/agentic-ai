@@ -278,3 +278,4 @@ python tokenizer.py
 - [ ] Inspect token IDs for a snake_case identifier.
 - [ ] Decode the token sequence for a snake_case identifier.
 - [ ] Compare two lengths of a snake_case identifier.
+- [ ] Check encode-decode round-tripping for a snake_case identifier.
