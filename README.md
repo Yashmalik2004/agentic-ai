@@ -97,3 +97,4 @@ python tokenizer.py
 - [ ] Document which example can run fully offline.
 - [ ] Add a short troubleshooting note for package import errors.
 - [ ] Add a short troubleshooting note for authentication failures.
+- [ ] Add a short troubleshooting note for connection failures.
