@@ -270,3 +270,4 @@ python tokenizer.py
 - [ ] Compare two lengths of email-shaped sample text.
 - [ ] Check encode-decode round-tripping for email-shaped sample text.
 - [ ] Record token boundaries found in email-shaped sample text.
+- [ ] Try normalized and unnormalized forms of email-shaped sample text.
