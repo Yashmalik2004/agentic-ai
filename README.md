@@ -294,3 +294,4 @@ python tokenizer.py
 - [ ] Compare repeated and unique variants of a camelCase identifier.
 - [ ] Document an observed tokenizer behavior for a camelCase identifier.
 - [ ] Build a reproducible fixture using a camelCase identifier.
+- [ ] Count tokens in an example with a short Python expression.
