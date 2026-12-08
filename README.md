@@ -247,3 +247,4 @@ python tokenizer.py
 - [ ] Count tokens in an example with an ISO-formatted date.
 - [ ] Inspect token IDs for an ISO-formatted date.
 - [ ] Decode the token sequence for an ISO-formatted date.
+- [ ] Compare two lengths of an ISO-formatted date.
