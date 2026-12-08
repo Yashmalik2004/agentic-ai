@@ -273,3 +273,4 @@ python tokenizer.py
 - [ ] Try normalized and unnormalized forms of email-shaped sample text.
 - [ ] Compare repeated and unique variants of email-shaped sample text.
 - [ ] Document an observed tokenizer behavior for email-shaped sample text.
+- [ ] Build a reproducible fixture using email-shaped sample text.
