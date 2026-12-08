@@ -226,3 +226,4 @@ python tokenizer.py
 - [ ] Build a reproducible fixture using a question ending in a question mark.
 - [ ] Count tokens in an example with a decimal number.
 - [ ] Inspect token IDs for a decimal number.
+- [ ] Decode the token sequence for a decimal number.
