@@ -341,3 +341,4 @@ python tokenizer.py
 - [ ] Check encode-decode round-tripping for accented text.
 - [ ] Record token boundaries found in accented text.
 - [ ] Try normalized and unnormalized forms of accented text.
+- [ ] Compare repeated and unique variants of accented text.
