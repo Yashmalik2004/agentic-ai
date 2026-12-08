@@ -117,3 +117,4 @@ python tokenizer.py
 - [ ] Try tokenizing a short code snippet.
 - [ ] Try tokenizing a small JSON string.
 - [ ] Compare a JSON string with an equivalent plain-language sentence.
+- [ ] Add a note explaining that token IDs are not word IDs.
