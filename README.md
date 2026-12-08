@@ -353,3 +353,4 @@ python tokenizer.py
 - [ ] Try normalized and unnormalized forms of text containing an emoji.
 - [ ] Compare repeated and unique variants of text containing an emoji.
 - [ ] Document an observed tokenizer behavior for text containing an emoji.
+- [ ] Build a reproducible fixture using text containing an emoji.
