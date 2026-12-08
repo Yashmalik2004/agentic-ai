@@ -174,3 +174,4 @@ python tokenizer.py
 - [ ] Compare repeated and unique variants of a two-word phrase.
 - [ ] Document an observed tokenizer behavior for a two-word phrase.
 - [ ] Build a reproducible fixture using a two-word phrase.
+- [ ] Count tokens in an example with leading whitespace.
