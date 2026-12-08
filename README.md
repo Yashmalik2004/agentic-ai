@@ -141,3 +141,4 @@ python tokenizer.py
 - [ ] Try a short sample input that contains emoji characters.
 - [ ] Compare truncating long input with splitting it into smaller chunks.
 - [ ] Check that decoded token pieces reconstruct the input in the expected order.
+- [ ] Inspect the request ID when diagnosing an API error.
