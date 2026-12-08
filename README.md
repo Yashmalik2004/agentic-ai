@@ -302,3 +302,4 @@ python tokenizer.py
 - [ ] Record token boundaries found in a short Python expression.
 - [ ] Try normalized and unnormalized forms of a short Python expression.
 - [ ] Compare repeated and unique variants of a short Python expression.
+- [ ] Document an observed tokenizer behavior for a short Python expression.
