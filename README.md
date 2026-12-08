@@ -334,3 +334,4 @@ python tokenizer.py
 - [ ] Compare repeated and unique variants of newline-separated text.
 - [ ] Document an observed tokenizer behavior for newline-separated text.
 - [ ] Build a reproducible fixture using newline-separated text.
+- [ ] Count tokens in an example with accented text.
