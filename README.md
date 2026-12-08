@@ -308,3 +308,4 @@ python tokenizer.py
 - [ ] Inspect token IDs for a small JSON object.
 - [ ] Decode the token sequence for a small JSON object.
 - [ ] Compare two lengths of a small JSON object.
+- [ ] Check encode-decode round-tripping for a small JSON object.
