@@ -169,3 +169,4 @@ python tokenizer.py
 - [ ] Decode the token sequence for a two-word phrase.
 - [ ] Compare two lengths of a two-word phrase.
 - [ ] Check encode-decode round-tripping for a two-word phrase.
+- [ ] Record token boundaries found in a two-word phrase.
