@@ -249,3 +249,4 @@ python tokenizer.py
 - [ ] Decode the token sequence for an ISO-formatted date.
 - [ ] Compare two lengths of an ISO-formatted date.
 - [ ] Check encode-decode round-tripping for an ISO-formatted date.
+- [ ] Record token boundaries found in an ISO-formatted date.
