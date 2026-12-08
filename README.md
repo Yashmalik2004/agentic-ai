@@ -66,3 +66,4 @@ python tokenizer.py
 - [ ] Compare token counts for a word and its plural form.
 - [ ] Compare token counts for a word and a related word with a prefix.
 - [ ] Inspect how leading spaces affect tokenization.
+- [ ] Inspect how repeated spaces affect tokenization.
