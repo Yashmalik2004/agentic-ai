@@ -83,3 +83,4 @@ python tokenizer.py
 - [ ] Print a helpful message when no command-line text is supplied.
 - [ ] Move repeated output formatting into a small helper function.
 - [ ] Add type annotations to a small helper function.
+- [ ] Add a module docstring describing the API example.
