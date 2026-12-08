@@ -295,3 +295,4 @@ python tokenizer.py
 - [ ] Document an observed tokenizer behavior for a camelCase identifier.
 - [ ] Build a reproducible fixture using a camelCase identifier.
 - [ ] Count tokens in an example with a short Python expression.
+- [ ] Inspect token IDs for a short Python expression.
