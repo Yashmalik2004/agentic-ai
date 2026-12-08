@@ -218,3 +218,4 @@ python tokenizer.py
 - [ ] Inspect token IDs for a question ending in a question mark.
 - [ ] Decode the token sequence for a question ending in a question mark.
 - [ ] Compare two lengths of a question ending in a question mark.
+- [ ] Check encode-decode round-tripping for a question ending in a question mark.
