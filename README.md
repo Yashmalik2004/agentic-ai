@@ -288,3 +288,4 @@ python tokenizer.py
 - [ ] Inspect token IDs for a camelCase identifier.
 - [ ] Decode the token sequence for a camelCase identifier.
 - [ ] Compare two lengths of a camelCase identifier.
+- [ ] Check encode-decode round-tripping for a camelCase identifier.
