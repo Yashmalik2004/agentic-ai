@@ -336,3 +336,4 @@ python tokenizer.py
 - [ ] Build a reproducible fixture using newline-separated text.
 - [ ] Count tokens in an example with accented text.
 - [ ] Inspect token IDs for accented text.
+- [ ] Decode the token sequence for accented text.
