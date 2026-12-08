@@ -43,3 +43,4 @@ python tokenizer.py
 - [ ] Add a note explaining why the API key must remain private.
 - [ ] Try loading the API key from the process environment without a .env file.
 - [ ] Confirm that the local .env file stays untracked.
+- [ ] Move the model name into a clearly named configuration variable.
