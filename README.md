@@ -167,3 +167,4 @@ python tokenizer.py
 - [ ] Count tokens in an example with a two-word phrase.
 - [ ] Inspect token IDs for a two-word phrase.
 - [ ] Decode the token sequence for a two-word phrase.
+- [ ] Compare two lengths of a two-word phrase.
