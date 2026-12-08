@@ -332,3 +332,4 @@ python tokenizer.py
 - [ ] Record token boundaries found in newline-separated text.
 - [ ] Try normalized and unnormalized forms of newline-separated text.
 - [ ] Compare repeated and unique variants of newline-separated text.
+- [ ] Document an observed tokenizer behavior for newline-separated text.
