@@ -45,3 +45,4 @@ python tokenizer.py
 - [ ] Confirm that the local .env file stays untracked.
 - [ ] Move the model name into a clearly named configuration variable.
 - [ ] Try a different prompt and compare the response.
+- [ ] Print only the response text instead of the full response object.
