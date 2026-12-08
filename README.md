@@ -172,3 +172,4 @@ python tokenizer.py
 - [ ] Record token boundaries found in a two-word phrase.
 - [ ] Try normalized and unnormalized forms of a two-word phrase.
 - [ ] Compare repeated and unique variants of a two-word phrase.
+- [ ] Document an observed tokenizer behavior for a two-word phrase.
