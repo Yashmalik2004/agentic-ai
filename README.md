@@ -93,3 +93,4 @@ python tokenizer.py
 - [ ] Mock the API client in a unit test instead of making a live request.
 - [ ] Test the response formatting helper with a sample response.
 - [ ] Test the missing-key error path without calling the API.
+- [ ] Document which example requires network access.
