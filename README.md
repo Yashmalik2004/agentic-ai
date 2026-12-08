@@ -310,3 +310,4 @@ python tokenizer.py
 - [ ] Compare two lengths of a small JSON object.
 - [ ] Check encode-decode round-tripping for a small JSON object.
 - [ ] Record token boundaries found in a small JSON object.
+- [ ] Try normalized and unnormalized forms of a small JSON object.
