@@ -254,3 +254,4 @@ python tokenizer.py
 - [ ] Compare repeated and unique variants of an ISO-formatted date.
 - [ ] Document an observed tokenizer behavior for an ISO-formatted date.
 - [ ] Build a reproducible fixture using an ISO-formatted date.
+- [ ] Count tokens in an example with a URL path.
