@@ -252,3 +252,4 @@ python tokenizer.py
 - [ ] Record token boundaries found in an ISO-formatted date.
 - [ ] Try normalized and unnormalized forms of an ISO-formatted date.
 - [ ] Compare repeated and unique variants of an ISO-formatted date.
+- [ ] Document an observed tokenizer behavior for an ISO-formatted date.
