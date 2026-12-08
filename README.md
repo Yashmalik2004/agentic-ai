@@ -185,3 +185,4 @@ python tokenizer.py
 - [ ] Document an observed tokenizer behavior for leading whitespace.
 - [ ] Build a reproducible fixture using leading whitespace.
 - [ ] Count tokens in an example with trailing whitespace.
+- [ ] Inspect token IDs for trailing whitespace.
