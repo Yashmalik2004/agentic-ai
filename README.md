@@ -89,3 +89,4 @@ python tokenizer.py
 - [ ] Add the standard main-module guard to an example script.
 - [ ] Add a test for token counting an empty string.
 - [ ] Add a test for token counting ordinary text.
+- [ ] Add a test for token counting punctuation-heavy text.
