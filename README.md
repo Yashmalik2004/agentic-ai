@@ -255,3 +255,4 @@ python tokenizer.py
 - [ ] Document an observed tokenizer behavior for an ISO-formatted date.
 - [ ] Build a reproducible fixture using an ISO-formatted date.
 - [ ] Count tokens in an example with a URL path.
+- [ ] Inspect token IDs for a URL path.
