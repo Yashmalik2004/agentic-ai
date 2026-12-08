@@ -203,3 +203,4 @@ python tokenizer.py
 - [ ] Try normalized and unnormalized forms of repeated internal spaces.
 - [ ] Compare repeated and unique variants of repeated internal spaces.
 - [ ] Document an observed tokenizer behavior for repeated internal spaces.
+- [ ] Build a reproducible fixture using repeated internal spaces.
