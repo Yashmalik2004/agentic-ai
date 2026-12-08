@@ -211,3 +211,4 @@ python tokenizer.py
 - [ ] Check encode-decode round-tripping for a punctuation sequence.
 - [ ] Record token boundaries found in a punctuation sequence.
 - [ ] Try normalized and unnormalized forms of a punctuation sequence.
+- [ ] Compare repeated and unique variants of a punctuation sequence.
