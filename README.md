@@ -344,3 +344,4 @@ python tokenizer.py
 - [ ] Compare repeated and unique variants of accented text.
 - [ ] Document an observed tokenizer behavior for accented text.
 - [ ] Build a reproducible fixture using accented text.
+- [ ] Count tokens in an example with text containing an emoji.
