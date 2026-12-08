@@ -139,3 +139,4 @@ python tokenizer.py
 - [ ] Review the current pricing documentation before estimating request cost.
 - [ ] Try a short sample input that contains accented characters.
 - [ ] Try a short sample input that contains emoji characters.
+- [ ] Compare truncating long input with splitting it into smaller chunks.
