@@ -68,3 +68,4 @@ python tokenizer.py
 - [ ] Inspect how leading spaces affect tokenization.
 - [ ] Inspect how repeated spaces affect tokenization.
 - [ ] Compare tokenization of a URL and ordinary prose.
+- [ ] Compare tokenization of a date in two different formats.
