@@ -298,3 +298,4 @@ python tokenizer.py
 - [ ] Inspect token IDs for a short Python expression.
 - [ ] Decode the token sequence for a short Python expression.
 - [ ] Compare two lengths of a short Python expression.
+- [ ] Check encode-decode round-tripping for a short Python expression.
