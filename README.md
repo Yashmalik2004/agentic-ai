@@ -213,3 +213,4 @@ python tokenizer.py
 - [ ] Try normalized and unnormalized forms of a punctuation sequence.
 - [ ] Compare repeated and unique variants of a punctuation sequence.
 - [ ] Document an observed tokenizer behavior for a punctuation sequence.
+- [ ] Build a reproducible fixture using a punctuation sequence.
