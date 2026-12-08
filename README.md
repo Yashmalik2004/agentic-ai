@@ -236,3 +236,4 @@ python tokenizer.py
 - [ ] Build a reproducible fixture using a decimal number.
 - [ ] Count tokens in an example with a comma-separated integer.
 - [ ] Inspect token IDs for a comma-separated integer.
+- [ ] Decode the token sequence for a comma-separated integer.
