@@ -200,3 +200,4 @@ python tokenizer.py
 - [ ] Compare two lengths of repeated internal spaces.
 - [ ] Check encode-decode round-tripping for repeated internal spaces.
 - [ ] Record token boundaries found in repeated internal spaces.
+- [ ] Try normalized and unnormalized forms of repeated internal spaces.
