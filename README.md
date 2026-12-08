@@ -347,3 +347,4 @@ python tokenizer.py
 - [ ] Count tokens in an example with text containing an emoji.
 - [ ] Inspect token IDs for text containing an emoji.
 - [ ] Decode the token sequence for text containing an emoji.
+- [ ] Compare two lengths of text containing an emoji.
