@@ -228,3 +228,4 @@ python tokenizer.py
 - [ ] Inspect token IDs for a decimal number.
 - [ ] Decode the token sequence for a decimal number.
 - [ ] Compare two lengths of a decimal number.
+- [ ] Check encode-decode round-tripping for a decimal number.
