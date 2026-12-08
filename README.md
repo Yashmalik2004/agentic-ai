@@ -222,3 +222,4 @@ python tokenizer.py
 - [ ] Record token boundaries found in a question ending in a question mark.
 - [ ] Try normalized and unnormalized forms of a question ending in a question mark.
 - [ ] Compare repeated and unique variants of a question ending in a question mark.
+- [ ] Document an observed tokenizer behavior for a question ending in a question mark.
