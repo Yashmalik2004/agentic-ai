@@ -162,3 +162,4 @@ python tokenizer.py
 - [ ] Record token boundaries found in a single short word.
 - [ ] Try normalized and unnormalized forms of a single short word.
 - [ ] Compare repeated and unique variants of a single short word.
+- [ ] Document an observed tokenizer behavior for a single short word.
