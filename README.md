@@ -177,3 +177,4 @@ python tokenizer.py
 - [ ] Count tokens in an example with leading whitespace.
 - [ ] Inspect token IDs for leading whitespace.
 - [ ] Decode the token sequence for leading whitespace.
+- [ ] Compare two lengths of leading whitespace.
