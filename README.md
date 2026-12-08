@@ -327,3 +327,4 @@ python tokenizer.py
 - [ ] Count tokens in an example with newline-separated text.
 - [ ] Inspect token IDs for newline-separated text.
 - [ ] Decode the token sequence for newline-separated text.
+- [ ] Compare two lengths of newline-separated text.
