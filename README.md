@@ -318,3 +318,4 @@ python tokenizer.py
 - [ ] Inspect token IDs for a Markdown heading.
 - [ ] Decode the token sequence for a Markdown heading.
 - [ ] Compare two lengths of a Markdown heading.
+- [ ] Check encode-decode round-tripping for a Markdown heading.
