@@ -277,3 +277,4 @@ python tokenizer.py
 - [ ] Count tokens in an example with a snake_case identifier.
 - [ ] Inspect token IDs for a snake_case identifier.
 - [ ] Decode the token sequence for a snake_case identifier.
+- [ ] Compare two lengths of a snake_case identifier.
