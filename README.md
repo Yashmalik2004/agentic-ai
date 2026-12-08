@@ -168,3 +168,4 @@ python tokenizer.py
 - [ ] Inspect token IDs for a two-word phrase.
 - [ ] Decode the token sequence for a two-word phrase.
 - [ ] Compare two lengths of a two-word phrase.
+- [ ] Check encode-decode round-tripping for a two-word phrase.
