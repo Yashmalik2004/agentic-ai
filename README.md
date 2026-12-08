@@ -340,3 +340,4 @@ python tokenizer.py
 - [ ] Compare two lengths of accented text.
 - [ ] Check encode-decode round-tripping for accented text.
 - [ ] Record token boundaries found in accented text.
+- [ ] Try normalized and unnormalized forms of accented text.
