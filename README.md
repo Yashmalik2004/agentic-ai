@@ -281,3 +281,4 @@ python tokenizer.py
 - [ ] Check encode-decode round-tripping for a snake_case identifier.
 - [ ] Record token boundaries found in a snake_case identifier.
 - [ ] Try normalized and unnormalized forms of a snake_case identifier.
+- [ ] Compare repeated and unique variants of a snake_case identifier.
