@@ -133,3 +133,4 @@ python tokenizer.py
 - [ ] Review the final checklist and remove any item that no longer applies.
 - [ ] Compare the documented setup steps with the commands in the repository.
 - [ ] Re-run the tokenizer example after changing its sample input.
+- [ ] Keep the practice examples small enough to run and review independently.
