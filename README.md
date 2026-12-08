@@ -85,3 +85,4 @@ python tokenizer.py
 - [ ] Add type annotations to a small helper function.
 - [ ] Add a module docstring describing the API example.
 - [ ] Add a module docstring describing the tokenizer example.
+- [ ] Use main functions so the examples can be imported safely.
