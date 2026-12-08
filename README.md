@@ -193,3 +193,4 @@ python tokenizer.py
 - [ ] Try normalized and unnormalized forms of trailing whitespace.
 - [ ] Compare repeated and unique variants of trailing whitespace.
 - [ ] Document an observed tokenizer behavior for trailing whitespace.
+- [ ] Build a reproducible fixture using trailing whitespace.
