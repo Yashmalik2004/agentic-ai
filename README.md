@@ -343,3 +343,4 @@ python tokenizer.py
 - [ ] Try normalized and unnormalized forms of accented text.
 - [ ] Compare repeated and unique variants of accented text.
 - [ ] Document an observed tokenizer behavior for accented text.
+- [ ] Build a reproducible fixture using accented text.
