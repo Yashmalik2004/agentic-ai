@@ -137,3 +137,4 @@ python tokenizer.py
 - [ ] Compare the first and last token IDs for several sample strings.
 - [ ] Compare estimated prompt tokens with the API usage metadata.
 - [ ] Review the current pricing documentation before estimating request cost.
+- [ ] Try a short sample input that contains accented characters.
