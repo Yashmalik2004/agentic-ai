@@ -72,3 +72,4 @@ python tokenizer.py
 - [ ] Compare tokenization of a number and its comma-separated form.
 - [ ] Print decoded token pieces with their token IDs side by side.
 - [ ] Join decoded token pieces and compare them with the original input.
+- [ ] Try encoding an empty string.
