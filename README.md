@@ -325,3 +325,4 @@ python tokenizer.py
 - [ ] Document an observed tokenizer behavior for a Markdown heading.
 - [ ] Build a reproducible fixture using a Markdown heading.
 - [ ] Count tokens in an example with newline-separated text.
+- [ ] Inspect token IDs for newline-separated text.
