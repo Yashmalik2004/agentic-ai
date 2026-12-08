@@ -57,3 +57,4 @@ python tokenizer.py
 - [ ] Compare two phrasings of the same question.
 - [ ] Save a sample response to a local file excluded from Git.
 - [ ] Try a prompt that asks for a definition and an example.
+- [ ] Record the number of input tokens for a sample prompt.
