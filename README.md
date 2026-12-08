@@ -145,3 +145,4 @@ python tokenizer.py
 - [ ] Handle rate-limit responses using the current API guidance.
 - [ ] Check the API documentation before changing retry behavior.
 - [ ] Add a maximum output length to a response experiment.
+- [ ] Compare a complete response with a streaming response.
