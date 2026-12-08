@@ -101,3 +101,4 @@ python tokenizer.py
 - [ ] Check that error output does not reveal the API key.
 - [ ] Keep generated output files out of version control.
 - [ ] Review ignored paths before committing local environment files.
+- [ ] Add an example prompt that requests a beginner-friendly explanation.
