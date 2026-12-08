@@ -220,3 +220,4 @@ python tokenizer.py
 - [ ] Compare two lengths of a question ending in a question mark.
 - [ ] Check encode-decode round-tripping for a question ending in a question mark.
 - [ ] Record token boundaries found in a question ending in a question mark.
+- [ ] Try normalized and unnormalized forms of a question ending in a question mark.
