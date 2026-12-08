@@ -323,3 +323,4 @@ python tokenizer.py
 - [ ] Try normalized and unnormalized forms of a Markdown heading.
 - [ ] Compare repeated and unique variants of a Markdown heading.
 - [ ] Document an observed tokenizer behavior for a Markdown heading.
+- [ ] Build a reproducible fixture using a Markdown heading.
