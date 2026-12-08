@@ -173,3 +173,4 @@ python tokenizer.py
 - [ ] Try normalized and unnormalized forms of a two-word phrase.
 - [ ] Compare repeated and unique variants of a two-word phrase.
 - [ ] Document an observed tokenizer behavior for a two-word phrase.
+- [ ] Build a reproducible fixture using a two-word phrase.
