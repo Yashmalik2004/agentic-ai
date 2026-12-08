@@ -161,3 +161,4 @@ python tokenizer.py
 - [ ] Check encode-decode round-tripping for a single short word.
 - [ ] Record token boundaries found in a single short word.
 - [ ] Try normalized and unnormalized forms of a single short word.
+- [ ] Compare repeated and unique variants of a single short word.
