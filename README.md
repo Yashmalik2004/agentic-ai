@@ -202,3 +202,4 @@ python tokenizer.py
 - [ ] Record token boundaries found in repeated internal spaces.
 - [ ] Try normalized and unnormalized forms of repeated internal spaces.
 - [ ] Compare repeated and unique variants of repeated internal spaces.
+- [ ] Document an observed tokenizer behavior for repeated internal spaces.
