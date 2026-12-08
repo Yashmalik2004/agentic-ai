@@ -244,3 +244,4 @@ python tokenizer.py
 - [ ] Compare repeated and unique variants of a comma-separated integer.
 - [ ] Document an observed tokenizer behavior for a comma-separated integer.
 - [ ] Build a reproducible fixture using a comma-separated integer.
+- [ ] Count tokens in an example with an ISO-formatted date.
