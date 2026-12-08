@@ -345,3 +345,4 @@ python tokenizer.py
 - [ ] Document an observed tokenizer behavior for accented text.
 - [ ] Build a reproducible fixture using accented text.
 - [ ] Count tokens in an example with text containing an emoji.
+- [ ] Inspect token IDs for text containing an emoji.
