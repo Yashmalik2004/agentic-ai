@@ -163,3 +163,4 @@ python tokenizer.py
 - [ ] Try normalized and unnormalized forms of a single short word.
 - [ ] Compare repeated and unique variants of a single short word.
 - [ ] Document an observed tokenizer behavior for a single short word.
+- [ ] Build a reproducible fixture using a single short word.
