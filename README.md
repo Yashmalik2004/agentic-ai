@@ -260,3 +260,4 @@ python tokenizer.py
 - [ ] Compare two lengths of a URL path.
 - [ ] Check encode-decode round-tripping for a URL path.
 - [ ] Record token boundaries found in a URL path.
+- [ ] Try normalized and unnormalized forms of a URL path.
