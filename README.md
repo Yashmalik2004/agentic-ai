@@ -282,3 +282,4 @@ python tokenizer.py
 - [ ] Record token boundaries found in a snake_case identifier.
 - [ ] Try normalized and unnormalized forms of a snake_case identifier.
 - [ ] Compare repeated and unique variants of a snake_case identifier.
+- [ ] Document an observed tokenizer behavior for a snake_case identifier.
