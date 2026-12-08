@@ -61,3 +61,4 @@ python tokenizer.py
 - [ ] Compare token counts for short and long prompts.
 - [ ] Compare token counts for plain text and punctuation-heavy text.
 - [ ] Try tokenizing a string that contains a newline.
+- [ ] Try tokenizing a string that contains a tab character.
