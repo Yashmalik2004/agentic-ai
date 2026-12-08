@@ -337,3 +337,4 @@ python tokenizer.py
 - [ ] Count tokens in an example with accented text.
 - [ ] Inspect token IDs for accented text.
 - [ ] Decode the token sequence for accented text.
+- [ ] Compare two lengths of accented text.
