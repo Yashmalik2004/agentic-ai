@@ -74,3 +74,4 @@ python tokenizer.py
 - [ ] Join decoded token pieces and compare them with the original input.
 - [ ] Try encoding an empty string.
 - [ ] Try encoding a string containing only whitespace.
+- [ ] Compare the model-specific encoding with an explicit encoding name.
