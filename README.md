@@ -242,3 +242,4 @@ python tokenizer.py
 - [ ] Record token boundaries found in a comma-separated integer.
 - [ ] Try normalized and unnormalized forms of a comma-separated integer.
 - [ ] Compare repeated and unique variants of a comma-separated integer.
+- [ ] Document an observed tokenizer behavior for a comma-separated integer.
