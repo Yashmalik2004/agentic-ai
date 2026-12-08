@@ -99,3 +99,4 @@ python tokenizer.py
 - [ ] Add a short troubleshooting note for authentication failures.
 - [ ] Add a short troubleshooting note for connection failures.
 - [ ] Check that error output does not reveal the API key.
+- [ ] Keep generated output files out of version control.
