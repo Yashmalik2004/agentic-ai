@@ -312,3 +312,4 @@ python tokenizer.py
 - [ ] Record token boundaries found in a small JSON object.
 - [ ] Try normalized and unnormalized forms of a small JSON object.
 - [ ] Compare repeated and unique variants of a small JSON object.
+- [ ] Document an observed tokenizer behavior for a small JSON object.
