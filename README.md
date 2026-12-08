@@ -307,3 +307,4 @@ python tokenizer.py
 - [ ] Count tokens in an example with a small JSON object.
 - [ ] Inspect token IDs for a small JSON object.
 - [ ] Decode the token sequence for a small JSON object.
+- [ ] Compare two lengths of a small JSON object.
