@@ -331,3 +331,4 @@ python tokenizer.py
 - [ ] Check encode-decode round-tripping for newline-separated text.
 - [ ] Record token boundaries found in newline-separated text.
 - [ ] Try normalized and unnormalized forms of newline-separated text.
+- [ ] Compare repeated and unique variants of newline-separated text.
