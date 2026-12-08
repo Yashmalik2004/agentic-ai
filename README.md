@@ -77,3 +77,4 @@ python tokenizer.py
 - [ ] Compare the model-specific encoding with an explicit encoding name.
 - [ ] Check what happens when an unsupported model name is supplied.
 - [ ] Wrap the token-count example in a reusable function.
+- [ ] Add a function that returns token IDs without printing them.
