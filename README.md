@@ -212,3 +212,4 @@ python tokenizer.py
 - [ ] Record token boundaries found in a punctuation sequence.
 - [ ] Try normalized and unnormalized forms of a punctuation sequence.
 - [ ] Compare repeated and unique variants of a punctuation sequence.
+- [ ] Document an observed tokenizer behavior for a punctuation sequence.
