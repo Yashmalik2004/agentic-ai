@@ -53,3 +53,4 @@ python tokenizer.py
 - [ ] Add a request timeout and document its value.
 - [ ] Compare concise and detailed prompts for the same question.
 - [ ] Ask the model for a response in a fixed number of sentences.
+- [ ] Ask the model to return a short numbered list.
