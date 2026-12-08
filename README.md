@@ -31,3 +31,7 @@ python tokenizer.py
 ```
 
 `agents.py` makes an API request and requires a valid API key and network access. `tokenizer.py` runs locally after installing its dependency.
+
+## Practice Checklist
+
+- [ ] Create a virtual environment and install the project dependencies inside it.
