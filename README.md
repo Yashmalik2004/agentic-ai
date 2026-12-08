@@ -118,3 +118,4 @@ python tokenizer.py
 - [ ] Try tokenizing a small JSON string.
 - [ ] Compare a JSON string with an equivalent plain-language sentence.
 - [ ] Add a note explaining that token IDs are not word IDs.
+- [ ] Add a note explaining that one word may use multiple tokens.
