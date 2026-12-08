@@ -268,3 +268,4 @@ python tokenizer.py
 - [ ] Inspect token IDs for email-shaped sample text.
 - [ ] Decode the token sequence for email-shaped sample text.
 - [ ] Compare two lengths of email-shaped sample text.
+- [ ] Check encode-decode round-tripping for email-shaped sample text.
