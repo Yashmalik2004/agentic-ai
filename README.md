@@ -313,3 +313,4 @@ python tokenizer.py
 - [ ] Try normalized and unnormalized forms of a small JSON object.
 - [ ] Compare repeated and unique variants of a small JSON object.
 - [ ] Document an observed tokenizer behavior for a small JSON object.
+- [ ] Build a reproducible fixture using a small JSON object.
