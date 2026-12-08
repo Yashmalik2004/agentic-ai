@@ -59,3 +59,4 @@ python tokenizer.py
 - [ ] Try a prompt that asks for a definition and an example.
 - [ ] Record the number of input tokens for a sample prompt.
 - [ ] Compare token counts for short and long prompts.
+- [ ] Compare token counts for plain text and punctuation-heavy text.
