@@ -176,3 +176,4 @@ python tokenizer.py
 - [ ] Build a reproducible fixture using a two-word phrase.
 - [ ] Count tokens in an example with leading whitespace.
 - [ ] Inspect token IDs for leading whitespace.
+- [ ] Decode the token sequence for leading whitespace.
