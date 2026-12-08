@@ -256,3 +256,4 @@ python tokenizer.py
 - [ ] Build a reproducible fixture using an ISO-formatted date.
 - [ ] Count tokens in an example with a URL path.
 - [ ] Inspect token IDs for a URL path.
+- [ ] Decode the token sequence for a URL path.
