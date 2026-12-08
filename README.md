@@ -315,3 +315,4 @@ python tokenizer.py
 - [ ] Document an observed tokenizer behavior for a small JSON object.
 - [ ] Build a reproducible fixture using a small JSON object.
 - [ ] Count tokens in an example with a Markdown heading.
+- [ ] Inspect token IDs for a Markdown heading.
