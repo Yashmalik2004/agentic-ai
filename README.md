@@ -148,3 +148,4 @@ python tokenizer.py
 - [ ] Compare a complete response with a streaming response.
 - [ ] Keep API request prompts separate from response formatting.
 - [ ] Validate required fields when experimenting with structured output.
+- [ ] Test response handling with an empty or missing text field.
