@@ -158,3 +158,4 @@ python tokenizer.py
 - [ ] Inspect token IDs for a single short word.
 - [ ] Decode the token sequence for a single short word.
 - [ ] Compare two lengths of a single short word.
+- [ ] Check encode-decode round-tripping for a single short word.
