@@ -112,3 +112,4 @@ python tokenizer.py
 - [ ] Try a multi-turn conversation using the documented API pattern.
 - [ ] Keep conversation history separate from the API key configuration.
 - [ ] Add a simple limit to the length of sample input text.
+- [ ] Check how token counts grow as sample input length increases.
