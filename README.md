@@ -326,3 +326,4 @@ python tokenizer.py
 - [ ] Build a reproducible fixture using a Markdown heading.
 - [ ] Count tokens in an example with newline-separated text.
 - [ ] Inspect token IDs for newline-separated text.
+- [ ] Decode the token sequence for newline-separated text.
