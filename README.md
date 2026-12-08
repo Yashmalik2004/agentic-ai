@@ -187,3 +187,4 @@ python tokenizer.py
 - [ ] Count tokens in an example with trailing whitespace.
 - [ ] Inspect token IDs for trailing whitespace.
 - [ ] Decode the token sequence for trailing whitespace.
+- [ ] Compare two lengths of trailing whitespace.
