@@ -182,3 +182,4 @@ python tokenizer.py
 - [ ] Record token boundaries found in leading whitespace.
 - [ ] Try normalized and unnormalized forms of leading whitespace.
 - [ ] Compare repeated and unique variants of leading whitespace.
+- [ ] Document an observed tokenizer behavior for leading whitespace.
