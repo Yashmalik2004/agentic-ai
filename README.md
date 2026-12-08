@@ -126,3 +126,4 @@ python tokenizer.py
 - [ ] Separate configuration from the prompt text.
 - [ ] Avoid printing the entire client configuration.
 - [ ] Use a fresh virtual environment to verify the setup steps.
+- [ ] Run both scripts after installing the documented dependencies.
