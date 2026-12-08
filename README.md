@@ -214,3 +214,4 @@ python tokenizer.py
 - [ ] Compare repeated and unique variants of a punctuation sequence.
 - [ ] Document an observed tokenizer behavior for a punctuation sequence.
 - [ ] Build a reproducible fixture using a punctuation sequence.
+- [ ] Count tokens in an example with a question ending in a question mark.
