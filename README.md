@@ -267,3 +267,4 @@ python tokenizer.py
 - [ ] Count tokens in an example with email-shaped sample text.
 - [ ] Inspect token IDs for email-shaped sample text.
 - [ ] Decode the token sequence for email-shaped sample text.
+- [ ] Compare two lengths of email-shaped sample text.
