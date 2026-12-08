@@ -227,3 +227,4 @@ python tokenizer.py
 - [ ] Count tokens in an example with a decimal number.
 - [ ] Inspect token IDs for a decimal number.
 - [ ] Decode the token sequence for a decimal number.
+- [ ] Compare two lengths of a decimal number.
