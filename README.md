@@ -303,3 +303,4 @@ python tokenizer.py
 - [ ] Try normalized and unnormalized forms of a short Python expression.
 - [ ] Compare repeated and unique variants of a short Python expression.
 - [ ] Document an observed tokenizer behavior for a short Python expression.
+- [ ] Build a reproducible fixture using a short Python expression.
