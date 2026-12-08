@@ -180,3 +180,4 @@ python tokenizer.py
 - [ ] Compare two lengths of leading whitespace.
 - [ ] Check encode-decode round-tripping for leading whitespace.
 - [ ] Record token boundaries found in leading whitespace.
+- [ ] Try normalized and unnormalized forms of leading whitespace.
