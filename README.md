@@ -134,3 +134,4 @@ python tokenizer.py
 - [ ] Compare the documented setup steps with the commands in the repository.
 - [ ] Re-run the tokenizer example after changing its sample input.
 - [ ] Keep the practice examples small enough to run and review independently.
+- [ ] Compare the first and last token IDs for several sample strings.
