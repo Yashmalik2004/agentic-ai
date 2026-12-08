@@ -40,3 +40,4 @@ python tokenizer.py
 - [ ] Check installed package versions with pip freeze.
 - [ ] Document how to activate the virtual environment in PowerShell.
 - [ ] Document how to deactivate the virtual environment.
+- [ ] Add a note explaining why the API key must remain private.
