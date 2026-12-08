@@ -103,3 +103,4 @@ python tokenizer.py
 - [ ] Review ignored paths before committing local environment files.
 - [ ] Add an example prompt that requests a beginner-friendly explanation.
 - [ ] Add an example prompt that requests a concise technical explanation.
+- [ ] Compare responses from two supported model choices.
