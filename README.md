@@ -82,3 +82,4 @@ python tokenizer.py
 - [ ] Add a command-line option for supplying sample text.
 - [ ] Print a helpful message when no command-line text is supplied.
 - [ ] Move repeated output formatting into a small helper function.
+- [ ] Add type annotations to a small helper function.
