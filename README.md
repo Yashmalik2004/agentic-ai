@@ -240,3 +240,4 @@ python tokenizer.py
 - [ ] Compare two lengths of a comma-separated integer.
 - [ ] Check encode-decode round-tripping for a comma-separated integer.
 - [ ] Record token boundaries found in a comma-separated integer.
+- [ ] Try normalized and unnormalized forms of a comma-separated integer.
