@@ -179,3 +179,4 @@ python tokenizer.py
 - [ ] Decode the token sequence for leading whitespace.
 - [ ] Compare two lengths of leading whitespace.
 - [ ] Check encode-decode round-tripping for leading whitespace.
+- [ ] Record token boundaries found in leading whitespace.
