@@ -129,3 +129,4 @@ python tokenizer.py
 - [ ] Run both scripts after installing the documented dependencies.
 - [ ] Verify the tokenizer output is repeatable for unchanged input.
 - [ ] Review the README commands in a new PowerShell session.
+- [ ] Check the Git status before recording generated experiment output.
