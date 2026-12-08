@@ -194,3 +194,4 @@ python tokenizer.py
 - [ ] Compare repeated and unique variants of trailing whitespace.
 - [ ] Document an observed tokenizer behavior for trailing whitespace.
 - [ ] Build a reproducible fixture using trailing whitespace.
+- [ ] Count tokens in an example with repeated internal spaces.
