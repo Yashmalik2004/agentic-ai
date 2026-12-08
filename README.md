@@ -116,3 +116,4 @@ python tokenizer.py
 - [ ] Compare a repeated phrase with a phrase containing varied words.
 - [ ] Try tokenizing a short code snippet.
 - [ ] Try tokenizing a small JSON string.
+- [ ] Compare a JSON string with an equivalent plain-language sentence.
