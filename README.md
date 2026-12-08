@@ -314,3 +314,4 @@ python tokenizer.py
 - [ ] Compare repeated and unique variants of a small JSON object.
 - [ ] Document an observed tokenizer behavior for a small JSON object.
 - [ ] Build a reproducible fixture using a small JSON object.
+- [ ] Count tokens in an example with a Markdown heading.
