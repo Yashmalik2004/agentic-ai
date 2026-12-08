@@ -35,3 +35,4 @@ python tokenizer.py
 ## Practice Checklist
 
 - [ ] Create a virtual environment and install the project dependencies inside it.
+- [ ] Record the Python version used for a successful run.
