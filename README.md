@@ -175,3 +175,4 @@ python tokenizer.py
 - [ ] Document an observed tokenizer behavior for a two-word phrase.
 - [ ] Build a reproducible fixture using a two-word phrase.
 - [ ] Count tokens in an example with leading whitespace.
+- [ ] Inspect token IDs for leading whitespace.
