@@ -230,3 +230,4 @@ python tokenizer.py
 - [ ] Compare two lengths of a decimal number.
 - [ ] Check encode-decode round-tripping for a decimal number.
 - [ ] Record token boundaries found in a decimal number.
+- [ ] Try normalized and unnormalized forms of a decimal number.
