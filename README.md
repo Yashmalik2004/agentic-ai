@@ -81,3 +81,4 @@ python tokenizer.py
 - [ ] Separate example input text from tokenization logic.
 - [ ] Add a command-line option for supplying sample text.
 - [ ] Print a helpful message when no command-line text is supplied.
+- [ ] Move repeated output formatting into a small helper function.
