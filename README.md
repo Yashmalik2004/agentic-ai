@@ -297,3 +297,4 @@ python tokenizer.py
 - [ ] Count tokens in an example with a short Python expression.
 - [ ] Inspect token IDs for a short Python expression.
 - [ ] Decode the token sequence for a short Python expression.
+- [ ] Compare two lengths of a short Python expression.
