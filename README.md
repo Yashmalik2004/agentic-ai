@@ -94,3 +94,4 @@ python tokenizer.py
 - [ ] Test the response formatting helper with a sample response.
 - [ ] Test the missing-key error path without calling the API.
 - [ ] Document which example requires network access.
+- [ ] Document which example can run fully offline.
