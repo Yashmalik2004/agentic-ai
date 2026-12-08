@@ -38,3 +38,4 @@ python tokenizer.py
 - [ ] Record the Python version used for a successful run.
 - [ ] Add a requirements file for the direct dependencies.
 - [ ] Check installed package versions with pip freeze.
+- [ ] Document how to activate the virtual environment in PowerShell.
