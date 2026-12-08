@@ -276,3 +276,4 @@ python tokenizer.py
 - [ ] Build a reproducible fixture using email-shaped sample text.
 - [ ] Count tokens in an example with a snake_case identifier.
 - [ ] Inspect token IDs for a snake_case identifier.
+- [ ] Decode the token sequence for a snake_case identifier.
