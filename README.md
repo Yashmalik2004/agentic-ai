@@ -154,3 +154,4 @@ python tokenizer.py
 - [ ] Add a repeatable sample input for comparing tokenizer changes.
 - [ ] Check how punctuation changes token boundaries in a fixed sentence.
 - [ ] Document any assumptions used when estimating token costs.
+- [ ] Compare tokenization before and after trimming outer whitespace.
