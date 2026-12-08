@@ -84,3 +84,4 @@ python tokenizer.py
 - [ ] Move repeated output formatting into a small helper function.
 - [ ] Add type annotations to a small helper function.
 - [ ] Add a module docstring describing the API example.
+- [ ] Add a module docstring describing the tokenizer example.
