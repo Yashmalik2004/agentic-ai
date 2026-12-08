@@ -106,3 +106,4 @@ python tokenizer.py
 - [ ] Compare responses from two supported model choices.
 - [ ] Read the current model documentation before changing the model name.
 - [ ] Record the date when an API behavior is verified.
+- [ ] Add a note that API responses can change over time.
