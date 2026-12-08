@@ -147,3 +147,4 @@ python tokenizer.py
 - [ ] Add a maximum output length to a response experiment.
 - [ ] Compare a complete response with a streaming response.
 - [ ] Keep API request prompts separate from response formatting.
+- [ ] Validate required fields when experimenting with structured output.
