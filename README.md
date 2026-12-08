@@ -104,3 +104,4 @@ python tokenizer.py
 - [ ] Add an example prompt that requests a beginner-friendly explanation.
 - [ ] Add an example prompt that requests a concise technical explanation.
 - [ ] Compare responses from two supported model choices.
+- [ ] Read the current model documentation before changing the model name.
