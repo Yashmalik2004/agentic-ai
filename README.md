@@ -263,3 +263,4 @@ python tokenizer.py
 - [ ] Try normalized and unnormalized forms of a URL path.
 - [ ] Compare repeated and unique variants of a URL path.
 - [ ] Document an observed tokenizer behavior for a URL path.
+- [ ] Build a reproducible fixture using a URL path.
