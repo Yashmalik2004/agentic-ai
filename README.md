@@ -338,3 +338,4 @@ python tokenizer.py
 - [ ] Inspect token IDs for accented text.
 - [ ] Decode the token sequence for accented text.
 - [ ] Compare two lengths of accented text.
+- [ ] Check encode-decode round-tripping for accented text.
