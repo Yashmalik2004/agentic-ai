@@ -243,3 +243,4 @@ python tokenizer.py
 - [ ] Try normalized and unnormalized forms of a comma-separated integer.
 - [ ] Compare repeated and unique variants of a comma-separated integer.
 - [ ] Document an observed tokenizer behavior for a comma-separated integer.
+- [ ] Build a reproducible fixture using a comma-separated integer.
