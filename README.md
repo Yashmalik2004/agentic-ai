@@ -132,3 +132,4 @@ python tokenizer.py
 - [ ] Check the Git status before recording generated experiment output.
 - [ ] Review the final checklist and remove any item that no longer applies.
 - [ ] Compare the documented setup steps with the commands in the repository.
+- [ ] Re-run the tokenizer example after changing its sample input.
