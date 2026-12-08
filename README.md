@@ -109,3 +109,4 @@ python tokenizer.py
 - [ ] Add a note that API responses can change over time.
 - [ ] Try requesting structured output for a small example.
 - [ ] Validate structured output before using its fields.
+- [ ] Try a multi-turn conversation using the documented API pattern.
