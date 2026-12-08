@@ -80,3 +80,4 @@ python tokenizer.py
 - [ ] Add a function that returns token IDs without printing them.
 - [ ] Separate example input text from tokenization logic.
 - [ ] Add a command-line option for supplying sample text.
+- [ ] Print a helpful message when no command-line text is supplied.
