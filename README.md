@@ -319,3 +319,4 @@ python tokenizer.py
 - [ ] Decode the token sequence for a Markdown heading.
 - [ ] Compare two lengths of a Markdown heading.
 - [ ] Check encode-decode round-tripping for a Markdown heading.
+- [ ] Record token boundaries found in a Markdown heading.
